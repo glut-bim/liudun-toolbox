@@ -8,7 +8,7 @@ $target = Join-Path $addins "LiuDun"
 $addinFile = Join-Path $addins "LiuDun.addin"
 $oldAddin = Join-Path $addins "六吨工具箱.addin"
 
-Write-Host "六吨工具箱 2.0 独立版 安装程序"
+Write-Host "六吨工具箱 2.4.1 独立版 安装程序"
 Write-Host ""
 
 if (-not (Test-Path $zip)) {
@@ -65,7 +65,7 @@ $xml = @"
     <FullClassName>LiuDun.App</FullClassName>
     <ClientId>6f3d2c1a-8b4e-4a55-9f2d-1c7b0a9e3d41</ClientId>
     <VendorId>LIUDUN</VendorId>
-    <VendorDescription>六吨工具箱 2.0 独立版</VendorDescription>
+    <VendorDescription>六吨工具箱 2.4.1 独立版</VendorDescription>
   </AddIn>
 </RevitAddIns>
 "@

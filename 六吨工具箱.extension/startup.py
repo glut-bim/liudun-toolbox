@@ -20,7 +20,7 @@ import os
 import re
 import time
 
-REPO_OWNER = "LIUsharkbee"
+REPO_OWNER = "glut-bim"
 REPO_NAME = "liudun-toolbox"
 BRANCH = "main"
 

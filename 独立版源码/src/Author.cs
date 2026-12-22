@@ -16,7 +16,7 @@ namespace LiuDun
     {
         public const string BuiltinName = "LIUsharkbee";
         public const string BuiltinAlias = "六吨";
-        public const string BuiltinRepo = "https://github.com/LIUsharkbee/liudun-toolbox";
+        public const string BuiltinRepo = "https://github.com/glut-bim/liudun-toolbox";
         public const string BuiltinYear = "2026";
         public const string BuiltinSig = "LIUsharkbee-2026-LD1";
 

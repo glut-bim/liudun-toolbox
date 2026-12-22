@@ -20,7 +20,7 @@ from pyrevit import forms, revit, script
 doc = revit.doc
 output = script.get_output()
 
-REPO_OWNER = "LIUsharkbee"
+REPO_OWNER = "glut-bim"
 REPO_NAME = "liudun-toolbox"
 REPO_URL = "https://github.com/{0}/{1}".format(REPO_OWNER, REPO_NAME)
 RELEASES_URL = REPO_URL + "/releases"

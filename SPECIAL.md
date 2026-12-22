@@ -15,7 +15,7 @@
 
 ## 下载
 
-**https://github.com/LIUsharkbee/liudun-toolbox/releases/tag/v1.3.2-special**
+**https://github.com/glut-bim/liudun-toolbox/releases/tag/v1.3.2-special**
 
 ```
 liudun-toolbox-1.3.2-special.zip
