@@ -2,12 +2,14 @@
 
 一套面向 **Revit 2020** 的工程排错与建模辅助工具集，共 57 个按钮。只读诊断优先，所有写操作都带确认、单事务、可 `Ctrl+Z` 撤销。
 
+由**桂林理工大学BIM协会**维护，面向校内同学免费使用。维护者：[@LIUsharkbee](https://github.com/LIUsharkbee)、[@wangfeng-998](https://github.com/wangfeng-998)。功能清单见 [FEATURES.md](FEATURES.md)，更新记录见 [CHANGELOG.md](CHANGELOG.md)，想一起做按钮见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
 现在有两种安装形态，功能完全相同：
 
 | 版本 | 形态 | 需要 pyRevit | 适合 |
 |---|---|---|---|
 | **2.4.1 独立版** | `.addin` + `LiuDun.dll`（内嵌 IronPython） | 不需要 | 新装、发给同事 |
-| 2.5 扩展版 | `.extension` 文件夹 | 需要 | 已有 pyRevit 环境 |
+| 2.4.1 扩展版 | `.extension` 文件夹 | 需要 | 已有 pyRevit 环境 |
 
 ## 六吨工具箱 2.4.1（独立版）
 
@@ -202,6 +204,12 @@
 ## 免责
 
 脚本按现状提供，使用前请备份模型。作者不对因使用本工具造成的模型损坏、数据丢失或工程损失负责。
+
+## 反馈与提需求
+
+- 装不上、按钮报错、想要新功能：到 [GitHub Issues](https://github.com/glut-bim/liudun-toolbox/issues) 提一条，写清 Revit 版本、点的哪个按钮、报错截图。独立版日志在 `%APPDATA%\六吨工具箱\logs\`，附上 `host.log` 最后几行最有用。
+- 安装时杀毒软件拦截 `.cmd` / `.ps1` / DLL 是常见情况：确认安装包来自本仓库 Releases 后，在杀毒软件里放行再装。
+- 提新功能时说清场景：你在做什么活、现在怎么手动做、希望按钮做到哪一步。只说「加个 XX 功能」很难排期。
 
 ## License
 
